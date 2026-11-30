@@ -1,1 +1,1 @@
-token = "Botunuzun tokenini buraya girin"
+token = "MTQ3MDQ5MjM0Nzk3MTI3Njk1Mg.GuL-m_.04BHCW_B9fRzD3b7Vw3oRZY0ytdsipmKeXLd1c"
