@@ -1,0 +1,1 @@
+## Discord boru yapmışlar
